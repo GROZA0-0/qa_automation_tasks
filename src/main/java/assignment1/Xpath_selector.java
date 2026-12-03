@@ -12,6 +12,7 @@ public class Xpath_selector {
 		WebDriverManager.edgedriver().setup();
 		 WebDriver driver =new EdgeDriver();
 		 driver.get("https://katalon-demo-cura.herokuapp.com/");
+		 
 		 driver.findElement(By.xpath("//a[@id='btn-make-appointment']"));
 		 driver.findElement(By.xpath("//a[contain(@id='appointment')]"));;
 		 
